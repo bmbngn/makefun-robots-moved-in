@@ -27,3 +27,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision (coordinator review, 10 Dec 2026): three parallel takeovers, then
+# the human demoted to houseplant-with-password. One sentence; kept.
